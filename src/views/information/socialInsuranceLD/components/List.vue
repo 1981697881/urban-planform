@@ -35,11 +35,12 @@ export default {
       type: null,
       columns: [
         { text: '姓名', name: 'empName', width: '100px' },
+        { text: '缴费月份', name: 'period', width: '100px' },
         { text: '身份证号码', name: 'idNo', width: '180px' },
         { text: '户口性质', name: 'householdType', width: '100px' },
-        { text: '养老基数', name: 'pensionBase', width: '100px' },
-        { text: '医疗基数', name: 'medicalBase', width: '100px' },
-        { text: '失业工伤基数', name: 'unemploymentInjuryBase', width: '120px' },
+        { text: '养老基数', name: 'insuranceBase', width: '100px' },
+        { text: '医疗基数', name: 'medBase', width: '100px' },
+        { text: '失业工伤基数', name: 'unitInsuranceBase', width: '120px' },
         {
           text: '单位支付部分',
           children: [
